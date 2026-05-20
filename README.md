@@ -99,6 +99,27 @@ python run_fp_batch.py --models gpt-4.1-mini --gt-path data/ground_truth/sensiti
 - Fictitious-play figure: `docs/pic/fp_similarity_gpt5_vs_deepseek-r1_side_by_side.png` and `evaluation_results/fp_*/*.json`
 - Sensitivity appendix figures: `docs/support material/appendix_assets/sensitivity_b/`
 
+## Citation
+
+If you use this benchmark, please cite the associated paper and this public
+release. GitHub can also read the repository-level metadata from
+`CITATION.cff`.
+
+Until the proceedings version is available, use:
+
+```bibtex
+@misc{from_outcomes_to_mechanisms_2026,
+  title        = {From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities},
+  author       = {Anonymous Authors},
+  year         = {2026},
+  note         = {Public benchmark release for KDD submission},
+  howpublished = {\url{https://github.com/Ansein/kdd-benchmark-from-outcomes-to-mechanisms}}
+}
+```
+
+After the paper is accepted and the official proceedings metadata is available,
+replace the temporary BibTeX entry above with the final KDD citation.
+
 ## Notes
 
 Large raw logs and private API configuration are intentionally excluded. The

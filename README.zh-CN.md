@@ -93,6 +93,26 @@ python run_fp_batch.py --models gpt-4.1-mini --gt-path data/ground_truth/sensiti
 - Fictitious-play 图：`docs/pic/fp_similarity_gpt5_vs_deepseek-r1_side_by_side.png` 和 `evaluation_results/fp_*/*.json`
 - Sensitivity 附录图：`docs/support material/appendix_assets/sensitivity_b/`
 
+## 引用方式
+
+如果使用本 benchmark，请引用对应论文和本公开仓库。GitHub 也可以从
+`CITATION.cff` 自动读取仓库级引用元数据。
+
+在正式 proceedings 信息发布前，可以先使用以下临时 BibTeX：
+
+```bibtex
+@misc{from_outcomes_to_mechanisms_2026,
+  title        = {From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities},
+  author       = {Anonymous Authors},
+  year         = {2026},
+  note         = {Public benchmark release for KDD submission},
+  howpublished = {\url{https://github.com/Ansein/kdd-benchmark-from-outcomes-to-mechanisms}}
+}
+```
+
+论文录用且官方 proceedings 元数据可用后，应将上面的临时条目替换为最终 KDD
+引用格式。
+
 ## 说明
 
 本公开包有意排除了大体积原始日志和私有 API 配置。仓库中包含的结果文件足以核验论文报告的 benchmark 结构、ground-truth schema、模型决策、Jaccard similarity、welfare deviation、EAS/quadrant analysis、fictitious-play trajectory 和 sensitivity aggregates。
