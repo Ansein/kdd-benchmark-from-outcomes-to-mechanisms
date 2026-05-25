@@ -2,7 +2,7 @@
 
 Chinese version: [`README.zh-CN.md`](README.zh-CN.md)
 
-This repository contains the public release package for the KDD submission
+This repository contains the public release package for the KDD 2026 paper
 "From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism
 Hallucination on Data Inference Externalities".
 
@@ -19,7 +19,7 @@ fictitious-play feedback experiments.
 - `sensitivity_results/scenario_b/`: parsed per-trial results and sensitivity summaries, excluding raw provider logs.
 - `evaluation_results/`: prompt-ladder, EAS/quadrant, and fictitious-play artifacts used by the paper figures.
 - `paper_results/`: compact paper-level result map, including the Table 1 source table.
-- `docs/KDD From Outcomes to Mechanisms.pdf`: submitted manuscript draft.
+- `docs/KDD From Outcomes to Mechanisms.pdf`: KDD 2026 paper PDF with author information.
 - `docs/prompts_b.md` and `docs/appendix_prompts.tex`: prompt ladder templates.
 - `docs/pic/`: main-paper result figures.
 - `docs/support material/appendix_assets/` and `docs/support_material/appendix_assets/`: appendix figures, mirrored for path compatibility.
@@ -101,24 +101,21 @@ python run_fp_batch.py --models gpt-4.1-mini --gt-path data/ground_truth/sensiti
 
 ## Citation
 
-If you use this benchmark, please cite the associated paper and this public
-release. GitHub can also read the repository-level metadata from
+If you use this benchmark, please cite the associated KDD 2026 paper and this
+public release. GitHub can also read the repository-level metadata from
 `CITATION.cff`.
 
-Until the proceedings version is available, use:
-
 ```bibtex
-@misc{from_outcomes_to_mechanisms_2026,
-  title        = {From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities},
-  author       = {Anonymous Authors},
-  year         = {2026},
-  note         = {Public benchmark release for KDD submission},
-  howpublished = {\url{https://github.com/Ansein/kdd-benchmark-from-outcomes-to-mechanisms}}
+@inproceedings{li2026outcomes,
+  author    = {Xuanyi Li and Ankun Feng and Nianze Jing and Zeyan Li and Yaxin Li and Keman Huang and Xiaoyong Du},
+  title     = {From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities},
+  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+  year      = {2026},
+  publisher = {ACM},
+  doi       = {10.1145/3770855.3817513},
+  url       = {https://doi.org/10.1145/3770855.3817513}
 }
 ```
-
-After the paper is accepted and the official proceedings metadata is available,
-replace the temporary BibTeX entry above with the final KDD citation.
 
 ## Notes
 

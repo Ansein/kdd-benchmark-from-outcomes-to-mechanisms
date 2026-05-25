@@ -1,6 +1,6 @@
 # From Outcomes to Mechanisms：公开 Benchmark 版本
 
-本仓库是 KDD 投稿论文
+本仓库是 KDD 2026 论文
 “From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism
 Hallucination on Data Inference Externalities” 的公开发布包。
 
@@ -14,7 +14,7 @@ Hallucination on Data Inference Externalities” 的公开发布包。
 - `sensitivity_results/scenario_b/`：已解析的逐 trial 结果和敏感度汇总结果，不包含原始 provider 日志。
 - `evaluation_results/`：论文图中使用的 prompt ladder、EAS/quadrant、fictitious-play 结果文件。
 - `paper_results/`：论文级结果索引，包括 Table 1 的源表。
-- `docs/KDD From Outcomes to Mechanisms.pdf`：投稿论文稿件。
+- `docs/KDD From Outcomes to Mechanisms.pdf`：包含作者信息的 KDD 2026 论文 PDF。
 - `docs/prompts_b.md` 和 `docs/appendix_prompts.tex`：prompt ladder 模板。
 - `docs/pic/`：论文正文结果图。
 - `docs/support material/appendix_assets/` 和 `docs/support_material/appendix_assets/`：附录图，两个路径都保留以兼容不同 tex 写法。
@@ -95,23 +95,20 @@ python run_fp_batch.py --models gpt-4.1-mini --gt-path data/ground_truth/sensiti
 
 ## 引用方式
 
-如果使用本 benchmark，请引用对应论文和本公开仓库。GitHub 也可以从
+如果使用本 benchmark，请引用对应 KDD 2026 论文和本公开仓库。GitHub 也可以从
 `CITATION.cff` 自动读取仓库级引用元数据。
 
-在正式 proceedings 信息发布前，可以先使用以下临时 BibTeX：
-
 ```bibtex
-@misc{from_outcomes_to_mechanisms_2026,
-  title        = {From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities},
-  author       = {Anonymous Authors},
-  year         = {2026},
-  note         = {Public benchmark release for KDD submission},
-  howpublished = {\url{https://github.com/Ansein/kdd-benchmark-from-outcomes-to-mechanisms}}
+@inproceedings{li2026outcomes,
+  author    = {Xuanyi Li and Ankun Feng and Nianze Jing and Zeyan Li and Yaxin Li and Keman Huang and Xiaoyong Du},
+  title     = {From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities},
+  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
+  year      = {2026},
+  publisher = {ACM},
+  doi       = {10.1145/3770855.3817513},
+  url       = {https://doi.org/10.1145/3770855.3817513}
 }
 ```
-
-论文录用且官方 proceedings 元数据可用后，应将上面的临时条目替换为最终 KDD
-引用格式。
 
 ## 说明
 

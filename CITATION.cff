@@ -3,6 +3,42 @@ title: "From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism 
 message: "If you use this benchmark, please cite the associated KDD paper."
 type: software
 authors:
-  - name: "Anonymous Authors"
+  - given-names: "Xuanyi"
+    family-names: "Li"
+  - given-names: "Ankun"
+    family-names: "Feng"
+  - given-names: "Nianze"
+    family-names: "Jing"
+  - given-names: "Zeyan"
+    family-names: "Li"
+  - given-names: "Yaxin"
+    family-names: "Li"
+  - given-names: "Keman"
+    family-names: "Huang"
+  - given-names: "Xiaoyong"
+    family-names: "Du"
 year: 2026
 license: MIT
+repository-code: "https://github.com/Ansein/kdd-benchmark-from-outcomes-to-mechanisms"
+preferred-citation:
+  type: conference-paper
+  title: "From Outcomes to Mechanisms: A Benchmark for Diagnosing LLM's Mechanism Hallucination on Data Inference Externalities"
+  authors:
+    - given-names: "Xuanyi"
+      family-names: "Li"
+    - given-names: "Ankun"
+      family-names: "Feng"
+    - given-names: "Nianze"
+      family-names: "Jing"
+    - given-names: "Zeyan"
+      family-names: "Li"
+    - given-names: "Yaxin"
+      family-names: "Li"
+    - given-names: "Keman"
+      family-names: "Huang"
+    - given-names: "Xiaoyong"
+      family-names: "Du"
+  year: 2026
+  doi: "10.1145/3770855.3817513"
+  publisher: "ACM"
+  collection-title: "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2"
